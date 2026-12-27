@@ -80,7 +80,7 @@ Most of my work focuses on helping teams **deploy faster, operate reliably, and 
 ## 📫 Let’s Connect
 
 - 📍 **Location:** Hyderabad, India  
-- ✉️ **Email:** venkatgcp23@gmail.com  
+- ✉️ **Email:** venkatreddygcp23@gmail.com  
 - 🔗 **LinkedIn:** linkedin.com/in/venkata-reddy-nadikattu  
 - 🧠 **Blog:**  https://medium.com/@Venkata-Reddy-DevOps 
   
